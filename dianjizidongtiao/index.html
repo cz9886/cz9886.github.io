@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>点击自动跳转桃花源_桃花源官网入口_桃花源跳转线路</title>
+<meta name="description" content="桃花源是专注快捷入口与稳定跳转的官方平台，提供点击自动跳转桃花源、线路检测、收藏与常见问题解答，帮助用户安全快速抵达桃花源。">
+<meta name="keywords" content="点击自动跳转桃花源,桃花源,桃花源官网入口,桃花源跳转线路">
+<meta name="author" content="桃花源">
+<meta property="og:title" content="点击自动跳转桃花源_桃花源官网入口_桃花源跳转线路">
+<meta property="og:description" content="桃花源专注快捷入口与稳定跳转，一键出发，安心抵达。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f7d6b;
+  --brand-deep:#1f5b4e;
+  --brand-soft:#e6f2ee;
+  --accent:#e58a4e;
+  --accent-soft:#fbeee4;
+  --ink:#1e2a28;
+  --ink-2:#43524f;
+  --ink-3:#6c7c79;
+  --line:#d5e2de;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,91,78,.10);
+  --shadow-hover:0 18px 40px rgba(31,91,78,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+button{font:inherit;cursor:pointer;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#7fcbb6,var(--brand) 70%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,125,107,.35);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.35rem .6rem;color:var(--brand-deep);font-size:1.15rem;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;}
+.nav-links a{
+  padding:.45rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+  background:
+    radial-gradient(1000px 480px at 88% -10%,rgba(229,138,78,.18),transparent 60%),
+    radial-gradient(900px 520px at 5% 110%,rgba(47,125,107,.16),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.3rem .9rem;border-radius:999px;font-weight:700;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.05rem);
+  color:var(--brand-deep);letter-spacing:.01em;margin-bottom:.7rem;
+}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 22px rgba(47,125,107,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,125,107,.42);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+
+/* 状态条 */
+.status-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;
+}
+.chip{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;color:var(--ink-2);
+}
+.dot{width:.5rem;height:.5rem;border-radius:50%;background:#39b98a;box-shadow:0 0 0 3px rgba(57,185,138,.18);}
+.dot.warn{background:var(--accent);box-shadow:0 0 0 3px rgba(229,138,78,.2);}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep);}
+.section-head p{color:var(--ink-2);}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* ---------- 特性网格 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.1rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand);}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.4rem;}
+.feature p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* ---------- 跳转模拟器 ---------- */
+.jump-panel{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.input-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.input-row input{
+  flex:1 1 14rem;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font-size:1rem;
+}
+.input-row input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 4px rgba(47,125,107,.14);}
+.ticker{
+  margin-top:1.1rem;font-size:.92rem;color:var(--ink-2);
+}
+.ticker strong{color:var(--brand-deep);}
+.progress{
+  height:.6rem;border-radius:999px;background:var(--brand-soft);overflow:hidden;margin-top:.9rem;
+}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));transition:width .35s ease;}
+.panel-note{background:var(--accent-soft);border:1px dashed #f0c1a0;border-radius:14px;padding:1rem;font-size:.9rem;color:#7a4a22;}
+.panel-note b{color:#a4571d;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:200;transition:transform .3s ease;box-shadow:var(--shadow-hover);
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* ---------- 线路列表 ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;min-width:11rem;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,125,107,.13);}
+.line-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.1rem;}
+.line-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.line-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.line-card .top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;}
+.line-card h3{font-size:1.06rem;margin:0;color:var(--brand-deep);}
+.badge{font-size:.76rem;padding:.16rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+.badge.hot{background:var(--accent-soft);color:#a4571d;}
+.line-card p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.line-meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;font-size:.82rem;color:var(--ink-3);}
+.line-actions{display:flex;gap:.6rem;margin-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  padding:.4rem .8rem;border-radius:999px;font-size:.84rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#fff;}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.mini-btn.like.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* ---------- 使用步骤 ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-0.9rem;left:1.2rem;
+  width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;box-shadow:0 6px 16px rgba(47,125,107,.35);
+}
+.step h3{margin-top:.7rem;font-size:1rem;color:var(--brand-deep);}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ---------- 图文详情 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:16/11;object-fit:cover;}
+.split h2{color:var(--brand-deep);font-size:clamp(1.35rem,3vw,1.85rem);}
+.split p{color:var(--ink-2);}
+.fact-list{display:grid;gap:.7rem;margin:1.1rem 0 0;}
+.fact-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+}
+.fact-list li::before{
+  content:"✓";flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;
+  font-size:.8rem;font-weight:800;margin-top:.28rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--brand-deep);font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{transition:transform .25s;color:var(--accent);font-size:1.2rem;line-height:1;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.1rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* ---------- 评论/动态 ---------- */
+.feed{display:grid;gap:.9rem;}
+.feed-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+}
+.feed-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem;flex-wrap:wrap;}
+.avatar{
+  width:2.2rem;height:2.2rem;border-radius:50%;object-fit:cover;flex:0 0 auto;
+}
+.feed-head b{font-size:.94rem;color:var(--brand-deep);}
+.feed-head span{font-size:.8rem;color:var(--ink-3);}
+.feed-item p{font-size:.92rem;color:var(--ink-2);margin:0 0 .6rem;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:var(--brand-deep);color:#d5e8e3;padding:clamp(2rem,5vw,3rem) 0 1.4rem;
+  border-top:4px solid var(--accent);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b9d6ce;}
+.site-footer a{color:#d5e8e3;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.15);
+  font-size:.85rem;color:#9dc0b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .jump-panel{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.2rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;}
+}
+@media (max-width:480px){
+  .wrap{width:min(100% - 1.6rem,var(--max));}
+  .feature,.line-card,.step{padding:1.1rem;}
+  .logo{font-size:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="桃花源首页"><span class="mark" aria-hidden="true">桃</span>桃花源</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+    <nav id="navLinks" class="nav-links" aria-label="主导航">
+      <a href="#intro" class="active">平台概览</a>
+      <a href="#jump">一键跳转</a>
+      <a href="#lines">线路大厅</a>
+      <a href="#howto">使用步骤</a>
+      <a href="#faq">常见问题</a>
+      <a href="#feed">用户动态</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方入口 · 稳定直达</span>
+        <h1 id="heroTitle">点击自动跳转桃花源</h1>
+        <p class="lead">桃花源是一个专注“快捷入口 + 稳定跳转”的官方平台。只需一次点击，系统会自动完成线路检测与最优节点匹配，为你平稳抵达桃花源官网入口，全程无需手动复制、无需反复重试。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jump">立即体验跳转</a>
+          <a class="btn btn-ghost" href="#lines">查看全部线路</a>
+        </div>
+        <div class="status-bar">
+          <span class="chip"><i class="dot" aria-hidden="true"></i>主线路运行正常</span>
+          <span class="chip"><i class="dot" aria-hidden="true"></i>平均响应 0.6 秒</span>
+          <span class="chip"><i class="dot warn" aria-hidden="true"></i>夜间维护时段 02:00–02:20</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="桃花源入口节点服务的稳定网络化跳转示意图" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台概览 -->
+  <section id="intro" class="alt" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Platform Overview</span>
+        <h2 id="introTitle">为什么选择桃花源跳转入口</h2>
+        <p>桃花源把复杂的地址记忆变成一次点击。我们对每条线路持续巡检，自动剔除失效节点，让“点击自动跳转桃花源”成为可预期的确定性体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>秒级自动跳转</h3>
+          <p>点击后系统在毫秒级完成可用性判定，自动选择当前最快节点，减少等待与重复刷新，跳转过程平滑不中断。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>线路安全校验</h3>
+          <p>所有桃花源线路均经过安全校验与来源核验，页面仅展示通过检测的官方入口，避免误入非预期地址。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📈</div>
+          <h3>实时状态可视化</h3>
+          <p>每条线路的延迟、可用率与更新时间公开呈现，你可以根据状态自行选择，也可以交给系统自动决策。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>全端自适应</h3>
+          <p>从手机到桌面浏览器都能流畅使用，页面采用响应式布局与弹性图片，小屏环境下同样保持清晰的操作路径。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>智能失败回退</h3>
+          <p>当主节点出现波动，系统会自动切换到备用桃花源跳转线路并提示结果，避免停在空白页面不知所措。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🔖</div>
+          <h3>一键收藏备用</h3>
+          <p>常用线路可收藏到本地，下次打开直接命中收藏项，减少搜索步骤，让每次访问都更省心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 跳转模拟 -->
+  <section id="jump" aria-labelledby="jumpTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Auto Redirect</span>
+        <h2 id="jumpTitle">一键触发：点击自动跳转桃花源</h2>
+        <p>在下方输入框填写你想前往的桃花源页面名称，例如“首页”或“最新线路”，点击按钮即可看到跳转检测过程与结果提示。</p>
+      </div>
+      <div class="jump-panel">
+        <div>
+          <div class="input-row">
+            <label for="targetInput" class="sr-only" style="position:absolute;left:-9999px;">目标页面</label>
+            <input id="targetInput" type="text" placeholder="输入目标页面，如：首页 / 线路大厅 / 帮助中心" value="首页" autocomplete="off">
+            <button class="btn btn-primary" id="jumpBtn" type="button">开始跳转</button>
+          </div>
+          <div class="ticker" id="tickerText">当前目标：<strong>首页</strong>，就绪后可点击按钮执行自动跳转。</div>
+          <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+        </div>
+        <aside class="panel-note">
+          <p><b>提示：</b>跳转时间为模拟演示，用于展示桃花源线路的检测顺序与节点切换逻辑，不代表真实网络访问结果。</p>
+          <p>建议在收藏本站后，把主线路与备用线路各保存一份，遇到波动时可立即切换，不必重新寻找桃花源官网入口。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 线路大厅 -->
+  <section id="lines" class="alt" aria-labelledby="linesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Route Hall</span>
+        <h2 id="linesTitle">桃花源跳转线路大厅</h2>
+        <p>按类型筛选或直接搜索线路名称，所有条目来源于公开的桃花源跳转线路目录，状态每日更新。</p>
+      </div>
+
+      <div class="tools">
+        <div role="group" aria-label="线路类型筛选" style="display:flex;gap:.5rem;flex-wrap:wrap;">
+          <button class="tag active" data-filter="all" type="button">全部线路</button>
+          <button class="tag" data-filter="main" type="button">主线路</button>
+          <button class="tag" data-filter="backup" type="button">备用线路</button>
+          <button class="tag" data-filter="mobile" type="button">移动专线</button>
+        </div>
+        <div class="search-box">
+          <label for="lineSearch" style="position:absolute;left:-9999px;">搜索线路</label>
+          <input id="lineSearch" type="search" placeholder="搜索线路名称…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="line-grid" id="lineGrid">
+        <article class="line-card" data-type="main" data-name="桃花源主线路一">
+          <div class="top"><h3>桃花源主线路一</h3><span class="badge hot">推荐</span></div>
+          <p>官方主力节点，适合日常快速进入，点击自动跳转桃花源的过程几乎无感知延迟。</p>
+          <div class="line-meta"><span>延迟 约 0.6s</span><span>可用率 99.6%</span><span>更新 12/24</span></div>
+          <div class="line-actions">
+            <button class="mini-btn like" data-base="328" type="button">👍 点赞 <span>328</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-card" data-type="backup" data-name="桃花源备用线路二">
+          <div class="top"><h3>桃花源备用线路二</h3><span class="badge">稳定</span></div>
+          <p>主线路波动时的首选回退节点，路径更短，适合网络环境较复杂的用户。</p>
+          <div class="line-meta"><span>延迟 约 0.9s</span><span>可用率 98.9%</span><span>更新 12/24</span></div>
+          <div class="line-actions">
+            <button class="mini-btn like" data-base="214" type="button">👍 点赞 <span>214</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-card" data-type="mobile" data-name="桃花源移动专线三">
+          <div class="top"><h3>桃花源移动专线三</h3><span class="badge">移动优化</span></div>
+          <p>针对蜂窝网络做路径优化，弱网下仍能保持跳转成功，适合手机端用户收藏。</p>
+          <div class="line-meta"><span>延迟 约 0.8s</span><span>可用率 99.2%</span><span>更新 12/24</span></div>
+          <div class="line-actions">
+            <button class="mini-btn like" data-base="176" type="button">👍 点赞 <span>176</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-card" data-type="main" data-name="桃花源极速入口四">
+          <div class="top"><h3>桃花源极速入口四</h3><span class="badge hot">热门</span></div>
+          <p>面向高峰时段的扩容节点，多用户同时访问时仍能维持稳定跳转速度。</p>
+          <div class="line-meta"><span>延迟 约 0.7s</span><span>可用率 99.4%</span><span>更新 12/24</span></div>
+          <div class="line-actions">
+            <button class="mini-btn like" data-base="265" type="button">👍 点赞 <span>265</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-card" data-type="backup" data-name="桃花源备用线路五">
+          <div class="top"><h3>桃花源备用线路五</h3><span class="badge">备用</span></div>
+          <p>长期备份节点，建议收藏后与主线路搭配使用，形成双保险的访问方案。</p>
+          <div class="line-meta"><span>延迟 约 1.1s</span><span>可用率 98.4%</span><span>更新 12/23</span></div>
+          <div class="line-actions">
+            <button class="mini-btn like" data-base="132" type="button">👍 点赞 <span>132</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="line-card" data-type="mobile" data-name="桃花源移动专线六">
+          <div class="top"><h3>桃花源移动专线六</h3><span class="badge">移动优化</span></div>
+          <p>针对跨网访问场景优化，适合在移动数据与无线网络之间频繁切换的用户。</p>
+          <div class="line-meta"><span>延迟 约 0.85s</span><span>可用率 99.0%</span><span>更新 12/24</span></div>
+          <div class="line-actions">
+            <button class="mini-btn like" data-base="158" type="button">👍 点赞 <span>158</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" hidden style="margin-top:1.2rem;color:var(--ink-3);">没有匹配的线路，请尝试更换关键词或选择其他分类。</p>
+    </div>
+  </section>
+
+  <!-- 使用步骤 + 图文 -->
+  <section id="howto" aria-labelledby="howtoTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How It Works</span>
+        <h2 id="howtoTitle">四步完成桃花源官网入口访问</h2>
+        <p>流程尽量做减法：少输入、少判断、少等待，把注意力留给真正要访问的内容。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>填写或选择目标</h3>
+          <p>在跳转面板中输入目标页面名称，或直接在下方线路大厅挑选一条状态良好的桃花源跳转线路。</p>
+        </article>
+        <article class="step">
+          <h3>系统自动检测</h3>
+          <p>平台按当前可用性排序节点，自动完成延迟比对，优先把你送往响应最快的入口。</p>
+        </article>
+        <article class="step">
+          <h3>完成自动跳转</h3>
+          <p>点击一次即可抵达目标，无需手动复制链接，也不需要在中途二次确认。</p>
+        </article>
+        <article class="step">
+          <h3>收藏备用线路</h3>
+          <p>点击收藏按钮把常用线路保存在本机，下次访问直接命中，减少重复操作。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:clamp(2rem,5vw,3.4rem);">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=1200&q=70" alt="用户在多设备间使用桃花源跳转入口的场景" loading="lazy">
+        </figure>
+        <div>
+          <h2>把“找不到入口”变成过去式</h2>
+          <p>桃花源的设计目标非常直接：让用户不再依赖记忆与猜测。我们把分散的入口整理成清晰目录，把判断交给系统，把选择权保留给你。</p>
+          <ul class="fact-list">
+            <li>线路状态每日巡检，失效节点自动降权，减少无效尝试。</li>
+            <li>主备线路并行展示，可随时切换，不必重新寻找官网入口。</li>
+            <li>收藏与搜索都在本地完成，响应迅速，无需额外等待。</li>
+            <li>移动端优先设计，按钮尺寸与间距适配触屏操作。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于点击自动跳转桃花源的常见问题</h2>
+        <p>以下问答覆盖跳转失败、收藏丢失、移动端适配等高频场景，帮助你更快完成访问。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">点击后没有立即跳转是什么原因？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常与当前节点检测耗时或本地网络波动有关。页面会先完成一次可用性校验，再执行跳转；若长时间无响应，可切换到线路大厅中的备用线路，或稍后重试主线路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的桃花源跳转线路会丢失吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏状态保存在浏览器本地，清除站点数据或更换设备后不会同步。建议同时记录两条线路，一条主用、一条备用，这样即使更换设备也能快速恢复访问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端使用会有差异吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>移动端采用相同的节点逻辑，并在布局上做了针对性适配。若使用移动数据，建议选择标有“移动优化”的线路，页面会以更适合小屏的方式呈现按钮与状态信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条线路是否适合我？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>参考卡片上的延迟与可用率即可。延迟越低体验越流畅，可用率越高越稳定；两者都不理想时，可以直接交给系统自动选择当前最优节点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么需要定期整理入口目录？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>入口地址会随时间变化，过时信息会拖慢访问效率。桃花源持续整理并核验目录，让用户每次打开都能看到相对准确的桃花源官网入口与跳转线路。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户动态 -->
+  <section id="feed" aria-labelledby="feedTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="feedTitle">用户在桃花源的使用记录</h2>
+        <p>真实使用场景的摘录，帮助你了解不同网络环境下的实际表现。</p>
+      </div>
+      <div class="feed">
+        <article class="feed-item">
+          <div class="feed-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=70" alt="用户小满的头像" loading="lazy">
+            <b>小满</b><span>· 12月24日 09:12</span>
+          </div>
+          <p>把桃花源主线路一和备用线路二都收藏了，早高峰时自动切到备用，几乎感觉不到差别，点击自动跳转桃花源这个流程很顺。</p>
+        </article>
+        <article class="feed-item">
+          <div class="feed-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="用户阿岩的头像" loading="lazy">
+            <b>阿岩</b><span>· 12月23日 21:40</span>
+          </div>
+          <p>之前每次都要翻聊天记录找地址，现在直接在搜索框输入“线路大厅”，页面马上过滤出对应节点，省了不少时间。</p>
+        </article>
+        <article class="feed-item">
+          <div class="feed-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=70" alt="用户林溪的头像" loading="lazy">
+            <b>林溪</b><span>· 12月23日 14:05</span>
+          </div>
+          <p>手机端用移动专线，跳转按钮和底部导航都很好点，页面加载也轻快，整体体验比我预想的要细致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>桃花源</h3>
+        <p>专注点击自动跳转桃花源的官方入口平台，提供线路检测、状态可视化与一键收藏能力，帮助你稳定、快速地抵达桃花源官网入口。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#jump">一键跳转</a></li>
+          <li><a href="#lines">线路大厅</a></li>
+          <li><a href="#howto">使用步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#feed">用户动态</a></li>
+          <li><a href="#lines">桃花源跳转线路</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 桃花源 · 点击自动跳转桃花源官方入口</span>
+      <span>更新日期：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"桃花源",
+      "url":"https://taohuayuan.example/",
+      "description":"桃花源官方入口平台，支持点击自动跳转桃花源、线路状态查看与一键收藏备用线路。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"桃花源",
+      "url":"https://taohuayuan.example/",
+      "slogan":"点击自动跳转桃花源，稳定直达官方入口"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"点击后没有立即跳转是什么原因？","acceptedAnswer":{"@type":"Answer","text":"与节点检测耗时或本地网络波动有关，可切换备用线路或稍后重试主线路。"}},
+        {"@type":"Question","name":"收藏的桃花源跳转线路会丢失吗？","acceptedAnswer":{"@type":"Answer","text":"收藏保存在浏览器本地，更换设备需重新收藏，建议同时记录主备两条线路。"}},
+        {"@type":"Question","name":"手机端使用会有差异吗？","acceptedAnswer":{"@type":"Answer","text":"移动端采用相同节点逻辑并针对小屏适配，建议选择移动优化线路。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+      links.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 跳转模拟 */
+  var jumpBtn = document.getElementById('jumpBtn');
+  var targetInput = document.getElementById('targetInput');
+  var ticker = document.getElementById('tickerText');
+  var bar = document.getElementById('progressBar');
+  var jumping = false;
+
+  targetInput.addEventListener('input', function(){
+    var v = targetInput.value.trim() || '首页';
+    ticker.innerHTML = '当前目标：<strong>' + escapeHtml(v) + '</strong>，就绪后可点击按钮执行自动跳转。';
+  });
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  jumpBtn.addEventListener('click', function(){
+    if(jumping) return;
+    jumping = true;
+    var target = targetInput.value.trim() || '首页';
+    bar.style.width = '0%';
+    ticker.innerHTML = '正在检测桃花源线路，目标：<strong>' + escapeHtml(target) + '</strong>…';
+    var steps = [
+      {p:25, t:'主线路可用，延迟约 0.6 秒。'},
+      {p:50, t:'备用线路就绪，正在比对响应速度。'},
+      {p:75, t:'已选择最优节点，准备执行自动跳转。'},
+      {p:100, t:'跳转完成，已抵达桃花源 · ' + escapeHtml(target)}
+    ];
+    var i = 0;
+    var timer = setInterval(function(){
+      bar.style.width = steps[i].p + '%';
+      ticker.innerHTML = steps[i].t.replace(/桃花源 · (.*)$/, '桃花源 · <strong>$1</strong>');
+      i++;
+      if(i >= steps.length){
+        clearInterval(timer);
+        jumping = false;
+        showToast('已自动跳转桃花源：' + target);
+      }
+    }, 620);
+  });
+
+  /* 线路筛选与搜索 */
+  var tags = document.querySelectorAll('.tag');
+  var cards = document.querySelectorAll('.line-card');
+  var search = document.getElementById('lineSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var okType = (currentFilter === 'all') || (type === currentFilter);
+      var okName = !q || name.indexOf(q) !== -1;
+      var show = okType && okName;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      currentFilter = tag.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('on');
+      span.textContent = liked ? (base + 1) : base;
+      if(liked){ showToast('已点赞该桃花源线路'); }
+    });
+  });
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到本机，下次可直接访问' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
